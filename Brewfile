@@ -1,5 +1,5 @@
 tap "ampcode/tap"
-tap "anthropics/tap", trusted: { casks: ["ant"] }
+tap "anthropics/tap"
 tap "artzainnn/tap", "https://github.com/Artzainnn/homebrew-tap"
 tap "dicklesworthstone/tap"
 tap "mieubrisse/agenc"
@@ -138,6 +138,8 @@ cask "aldente"
 cask "amp-app"
 # Memory training application
 cask "anki"
+# CLI for the Claude Platform
+cask "anthropics/tap/ant", trusted: true
 # OpenAI's official ChatGPT desktop app
 cask "chatgpt"
 # Automated testing of webapps for Google Chrome
