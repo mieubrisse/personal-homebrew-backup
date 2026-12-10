@@ -52,6 +52,8 @@ brew "git"
 brew "git-filter-repo"
 # Clones a git repository and keeps it synchronized with the upstream
 brew "git-sync"
+# Audit git repos for secrets
+brew "gitleaks"
 # Open source programming language to build simple/reliable/efficient software
 brew "go"
 # Fast linters runner for Go
