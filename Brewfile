@@ -6,6 +6,7 @@ tap "mieubrisse/agenc"
 tap "mieubrisse/cmdk"
 tap "mieubrisse/yappblocker"
 tap "resend/cli"
+tap "swade1987/tap"
 # Automate deployment, configuration, and upgrading
 brew "ansible"
 # B2 Cloud Storage Command-Line Tools
@@ -128,6 +129,8 @@ brew "mieubrisse/cmdk/cmdk", trusted: true
 brew "mieubrisse/yappblocker/yappblocker", trusted: true
 # Command-line interface for Resend
 brew "resend/cli/resend", trusted: true
+# MCP server that reads WhatsApp desktop chats and places reply drafts
+brew "swade1987/tap/whatsapp-mcp", trusted: true
 # Password manager that keeps all passwords secure behind one password
 cask "1password"
 # Command-line interface for 1Password
