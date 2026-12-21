@@ -1,4 +1,3 @@
-tap "4ier/tap"
 tap "ampcode/tap"
 tap "anthropics/tap"
 tap "artzainnn/tap", "https://github.com/Artzainnn/homebrew-tap"
@@ -122,16 +121,12 @@ brew "vim"
 brew "whisper.cpp"
 # Feature-rich command-line audio/video downloader
 brew "yt-dlp"
-# Full-featured CLI for Notion. Like gh for GitHub, but for Notion.
-brew "4ier/tap/notion-cli", trusted: true
 # CLI for Amp, the frontier coding agent
 brew "ampcode/tap/ampcode", trusted: true
 # Terminal file navigator — ⌘-K for your shell
 brew "mieubrisse/cmdk/cmdk", trusted: true
 # Kill distracting macOS apps on a schedule
 brew "mieubrisse/yappblocker/yappblocker", trusted: true
-# Command-line interface for Resend
-brew "resend/cli/resend", trusted: true
 # MCP server that reads WhatsApp desktop chats and places reply drafts
 brew "swade1987/tap/whatsapp-mcp", trusted: true
 # Password manager that keeps all passwords secure behind one password
