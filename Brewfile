@@ -159,7 +159,6 @@ cask "discord"
 cask "disk-inventory-x"
 # App to build and share containerised applications and microservices
 cask "docker-desktop"
-cask "dozer"
 # Web browser
 cask "firefox"
 # Screen colour temperature controller
@@ -168,8 +167,6 @@ cask "flux-app"
 cask "gcloud-cli"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
-# Go (golang) IDE
-cask "goland"
 # Web browser
 cask "google-chrome"
 # Client for the Google Drive storage service
