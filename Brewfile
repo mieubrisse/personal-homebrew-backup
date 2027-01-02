@@ -214,6 +214,8 @@ cask "steam"
 cask "t3-code"
 # Mesh VPN based on WireGuard
 cask "tailscale-app"
+# Messaging app with a focus on speed and security
+cask "telegram"
 # To-do list
 cask "todoist-app"
 # Calendar
